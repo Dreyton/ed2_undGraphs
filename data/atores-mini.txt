@@ -1,0 +1,10 @@
+Kevin Bacon|Tom Hanks|Meryl Streep
+Tom Hanks|Steven Spielberg|Meg Ryan
+Meryl Streep|Robert De Niro|Dustin Hoffman
+Steven Spielberg|George Lucas|Harrison Ford
+Robert De Niro|Al Pacino
+Al Pacino|Marlon Brando
+Marlon Brando|James Dean
+George Lucas|Harrison Ford
+Meg Ryan|Billy Crystal
+Dustin Hoffman|Robert Redford
